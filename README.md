@@ -14,7 +14,7 @@ the merge commit itself did. Intact re-runs each merge and reports:
   outside any conflict
 
 Part of the [Mainfast suite](https://github.com/mainfast/mainfast/blob/main/README.md). Free for everyone, with no key, under
-[FSL-1.1-ALv2](https://github.com/mainfast/mainfast/blob/main/README.md#licence); see [the plans](https://github.com/mainfast/mainfast/blob/main/README.md#free-and-open-source-and-enterprise).
+[FSL-1.1-ALv2](https://github.com/mainfast/mainfast/blob/main/README.md#licence); see [the plans](https://github.com/mainfast/mainfast/blob/main/README.md#plans).
 
 ## Quick start
 
